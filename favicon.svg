@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Tolga Oto Kurtarma">
+  <rect width="64" height="64" rx="12" fill="#0b1119"/>
+  <path d="M10 44h44v4H10z" fill="#f86000"/>
+  <path d="M18 40V22h10l6 10h12v8H18z" fill="#f86000"/>
+  <path d="M40 22h6v18h-6z" fill="#f86000"/>
+  <circle cx="24" cy="44" r="5" fill="#f4f7f9"/>
+  <circle cx="44" cy="44" r="5" fill="#f4f7f9"/>
+</svg>
